@@ -22,6 +22,7 @@ Run from the repository root in a PowerShell session with the listed commands av
 | Which checkpoints are older than seven days on this host? | [Checkpoint age](Hyper-V/Get-TRCheckpointAge.ps1) | Hyper-V module and local host read access |
 | Which VMs are running in a specific subscription? | [VM power states](Azure/Get-TRVmPowerState.ps1) | Az.Accounts and Az.Compute with an active context |
 | What active alerts does the backup server report? | [Backup alerts](MABS/Get-TRBackupAlert.ps1) | MABS management shell with Get-DPMAlert |
+| Is the latest recovery point within its time objective? | [Recovery point age](MABS/RecoveryPointAge.md) | PowerShell 5.1+, timestamp and copy-specific objective |
 
 Run each example separately in the appropriate shell. Replace the example host and subscription values. For PowerCLI, pass the connection object returned by Connect-VIServer.
 
